@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- generator="Joomla! - Open Source Content Management" -->
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>De Stille Disco - Home</title>
+		<description><![CDATA[ADGM Events - De Stille Disco - Wij zijn de leverancier van stille disco's voor feesten en partijen in Groningen, Drenthe en Friesland. Wij komen uiteraard ook graag in de rest van het land!]]></description>
+		<link>https://www.destilledisco.nl/</link>
+		<lastBuildDate>Sun, 19 Apr 2026 19:32:54 +0000</lastBuildDate>
+		<generator>Joomla! - Open Source Content Management</generator>
+		<atom:link rel="self" type="application/rss+xml" href="https://www.destilledisco.nl/?format=feed&amp;type=rss"/>
+		<language>nl-nl</language>
+	</channel>
+</rss>
