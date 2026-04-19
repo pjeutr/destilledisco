@@ -2049,7 +2049,7 @@ html:not(.uk-touch) .uk-nav-offcanvas ul a:hover {
 /* Sub-object: `uk-navbar-flip`
  ========================================================================== */
 .uk-navbar-flip {
-  float: right;
+  /* float: right; */
 }
 /* ========================================================================
    Component: Subnav
