@@ -1,0 +1,6 @@
+
+
+git commit doen, maar geen push het staat niet op github
+daarna met rsync overzetten
+
+rsync -zav destilledisco.nl mslnd.nl:
